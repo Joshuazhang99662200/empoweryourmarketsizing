@@ -171,6 +171,8 @@ python scripts/build_skillhub.py
 | 路径 | 内容 |
 |---|---|
 | `SKILL.md` | 研究流程和执行约定 |
+| `assets/brand/brand-lockup.png` | README 品牌字标 | 
+| `assets/diagrams/research-workflow.svg` | 八阶段研究流程图 |
 | `references/methodology.yaml` | 市场口径、证据、推测、参数和交付规则 |
 | `references/atoms.md` | 21 种经济关系原子 |
 | `references/contracts.md` | 证据、计算、BP 差异桥和输出要求 |

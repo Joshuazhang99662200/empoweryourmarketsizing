@@ -1,22 +1,21 @@
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/Joshuazhang99662200/empoweryourmarketsizing/main/assets/brand/brand-lockup.png" alt="Empower Your Market Sizing" width="760" />
-</h1>
-
-<p align="center">市场规模测算与 BP 复核</p>
-
 <p align="center">
-  <a href="https://github.com/Joshuazhang99662200/empoweryourmarketsizing/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Joshuazhang99662200/empoweryourmarketsizing?style=flat-square&color=68745f" alt="Latest Release" />
-  </a>
-  <a href="https://github.com/Joshuazhang99662200/empoweryourmarketsizing/stargazers">
-    <img src="https://img.shields.io/github/stars/Joshuazhang99662200/empoweryourmarketsizing?style=flat-square" alt="GitHub Stars" />
-  </a>
-  <img src="https://img.shields.io/badge/Skill-market--sizing-68745f?style=flat-square" alt="Market Sizing Skill" />
-  <img src="https://img.shields.io/badge/Output-Formula--backed%20Excel-68745f?style=flat-square" alt="Formula-backed Excel" />
-  <img src="https://img.shields.io/badge/License-MIT-68745f?style=flat-square" alt="MIT License" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/brand-lockup-dark.svg" />
+    <img src="assets/brand/brand-lockup.svg" alt="Empower Your Market Sizing" width="760" />
+  </picture>
 </p>
 
-从研究命题、商业计划书（BP）或已有测算出发，按实际交易关系建立市场规模模型，完成参数研究、逐年计算和核验，最后交付一份可复算的 Excel。
+<p align="center">
+  <a href="https://github.com/Joshuazhang99662200/empoweryourmarketsizing/releases/latest"><img src="https://img.shields.io/github/v/release/Joshuazhang99662200/empoweryourmarketsizing?style=flat-square&color=6c805d" alt="Latest release" /></a>
+  <a href="https://github.com/Joshuazhang99662200/empoweryourmarketsizing/stargazers"><img src="https://img.shields.io/github/stars/Joshuazhang99662200/empoweryourmarketsizing?style=flat-square&color=6c805d" alt="GitHub stars" /></a>
+  <img src="https://img.shields.io/badge/Agent%20Skill-market--sizing-6c805d?style=flat-square" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/Output-Formula--backed%20Excel-6c805d?style=flat-square" alt="Output" />
+  <img src="https://img.shields.io/badge/License-MIT-6c805d?style=flat-square" alt="MIT License" />
+</p>
+
+**从一个研究命题，到一份可复算的市场规模模型。**
+
+面向市场规模测算与 BP 复核的 Agent Skill。按真实交易组合经济关系，以证据和有依据的推测建立预测参数，将公式树、计算明细、情景和核验结果组织进 Excel。
 
 ## 能做什么
 
@@ -26,15 +25,16 @@
 
 本 Skill 用于市场规模测算与 BP 市场数字复核，不负责企业估值或完整尽职调查，也不以摘录第三方报告中的市场规模数字代替测算。
 
-## 研究流程
-
-一项研究从输入材料开始，经过口径定义、模型搭建、变量查证和逐年计算，最后形成工作簿。各环节使用同一套变量和计算关系，修改输入后可以沿模型依赖关系重算。
+## 如何运作
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Joshuazhang99662200/empoweryourmarketsizing/main/assets/diagrams/research-workflow.svg" alt="市场规模研究流程图：从研究输入到可复算 Excel 的八个阶段" width="1100" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/research-workflow-dark.svg" />
+    <img src="assets/diagrams/research-workflow.svg" alt="市场规模研究架构：输入、研究模型、工作簿与核验" width="1000" />
+  </picture>
 </p>
 
-<sub>流程按研究输入、市场定义、模型构建、证据整理、参数判断、逐年计算、情景分析与三类核验展开。资料不足时，单独保留推测依据、替代值和证伪条件。</sub>
+研究从具体交易出发，而非从行业分类直接套公式。宿主 Agent 按需选择经济关系、整理证据并执行逐年计算，最终把研究与核验保留在同一份工作簿中。
 
 ## 每一步怎么做
 
@@ -171,8 +171,8 @@ python scripts/build_skillhub.py
 | 路径 | 内容 |
 |---|---|
 | `SKILL.md` | 研究流程和执行约定 |
-| `assets/brand/brand-lockup.png` | README 品牌字标 | 
-| `assets/diagrams/research-workflow.svg` | 八阶段研究流程图 |
+| `assets/brand/` | 圆形品牌标识、浅色与深色字标 | 
+| `assets/diagrams/` | 模块化研究架构图（浅色 / 深色） |
 | `references/methodology.yaml` | 市场口径、证据、推测、参数和交付规则 |
 | `references/atoms.md` | 21 种经济关系原子 |
 | `references/contracts.md` | 证据、计算、BP 差异桥和输出要求 |

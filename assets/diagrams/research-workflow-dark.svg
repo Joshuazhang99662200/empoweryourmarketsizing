@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" aria-label="市场规模研究架构"><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif}.flow{animation:move 2s linear infinite}@keyframes move{to{stroke-dashoffset:-22}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#afc39c"/></marker></defs><rect width="1000" height="570" rx="12" fill="#181b18"/>
+<text x="20" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">01 / INPUT</text>
+<text x="269" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">02 / AGENT-DRIVEN MODELING</text>
+<text x="775" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">03 / DELIVERY</text>
+<text x="20" y="55" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">研究输入</text>
+<rect x="20" y="68" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="88" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">自然语言研究命题</text>
+<rect x="20" y="110" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">商业计划书 / BP</text>
+<rect x="20" y="152" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">已有市场测算</text>
+<text x="20" y="216" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">证据与约束</text>
+<rect x="20" y="230" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="250" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">公开统计与企业披露</text>
+<rect x="20" y="272" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="292" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">合同 / 工艺 / 使用数据</text>
+<rect x="20" y="314" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="334" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">地域、年度与交易口径</text>
+<rect x="20" y="356" width="182" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="111" y="376" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">用户材料与授权边界</text>
+<path d="M202 83.5H226V371.5H202" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 125.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 167.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 245.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 287.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M202 329.5H226" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M226 218H269" fill="none" stroke="#afc39c" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<rect x="269" y="38" width="462" height="382" rx="14" fill="#232720" stroke="#edf0e7"/>
+<text x="290" y="69" text-anchor="start" font-size="23" font-weight="650" fill="#edf0e7">Market Sizing</text>
+<text x="710" y="69" text-anchor="end" font-size="12" font-weight="650" fill="#afc39c">SKILL · MIT</text>
+<rect x="287" y="83" width="426" height="119" rx="10" fill="#292e26" stroke="#68745f"/>
+<text x="301" y="106" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">研究模型 · 交易口径</text>
+<circle cx="307" cy="127" r="2.8" fill="#afc39c"/>
+<text x="317" y="131" text-anchor="start" font-size="13" font-weight="400" fill="#edf0e7">定义市场边界与交易层级</text>
+<circle cx="307" cy="150" r="2.8" fill="#afc39c"/>
+<text x="317" y="154" text-anchor="start" font-size="13" font-weight="400" fill="#edf0e7">组合 21 种经济关系，构建公式依赖图</text>
+<circle cx="307" cy="173" r="2.8" fill="#afc39c"/>
+<text x="317" y="177" text-anchor="start" font-size="13" font-weight="400" fill="#edf0e7">研究参数、证据身份与年度变化机制</text>
+<text x="290" y="226" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">方法组件 / ON DEMAND</text>
+<rect x="287" y="237" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="297" y="257" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">基数与采用</text>
+<text x="297" y="275" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">B · E · A · U</text>
+<rect x="432" y="237" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="442" y="257" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">量价与合同</text>
+<text x="442" y="275" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">QP · AC · BOM</text>
+<rect x="577" y="237" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="587" y="257" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">拆分与汇总</text>
+<text x="587" y="275" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">TD · UP · AGG…</text>
+<rect x="287" y="296" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="297" y="316" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">供给与存量</text>
+<text x="297" y="334" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">CAP · SF · REP…</text>
+<rect x="432" y="296" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="442" y="316" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">时间变化</text>
+<text x="442" y="334" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">T · 年度传导</text>
+<rect x="577" y="296" width="136" height="51" rx="8" fill="#292e26" stroke="#68745f"/>
+<text x="587" y="316" text-anchor="start" font-size="15" font-weight="650" fill="#edf0e7">合理推测</text>
+<text x="587" y="334" text-anchor="start" font-size="11" font-weight="400" fill="#aeb7a4">代理、替代与证伪</text>
+<rect x="287" y="360" width="426" height="43" rx="9" fill="#35432e" stroke="#afc39c"/>
+<text x="302" y="386" text-anchor="start" font-size="14" font-weight="400" fill="#edf0e7">宿主工具：取证 · 数值计算 · Excel 组织与重算</text>
+<path d="M731 218H754" fill="none" stroke="#afc39c" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<text x="775" y="55" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">一份可复算 Excel</text>
+<rect x="775" y="68" width="205" height="31" rx="15.5" fill="#35432e" stroke="#afc39c"/>
+<text x="877.5" y="88" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">测算结果与年度区间</text>
+<rect x="775" y="110" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">公式树与计算明细</text>
+<rect x="775" y="152" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">来源、证据与假设</text>
+<rect x="775" y="194" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="214" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">情景与敏感性</text>
+<rect x="775" y="236" width="205" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="877.5" y="256" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">BP 原式与差异桥</text>
+<path d="M754 83.5H775M754 83.5V251.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M754 125.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M754 167.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M754 209.5H775" fill="none" stroke="#68745f" stroke-width="1.2" />
+<rect x="775" y="302" width="205" height="101" rx="9" fill="#292e26" stroke="#68745f"/>
+<text x="789" y="326" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">工作簿是研究底稿</text>
+<text x="789" y="347" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">改参数 → 重算下游</text>
+<text x="789" y="365" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">保留证据限制</text>
+<text x="789" y="383" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">不默认另附重复报告</text>
+<path d="M500 420V445" fill="none" stroke="#afc39c" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<rect x="20" y="445" width="960" height="107" rx="12" fill="none" stroke="#afc39c" stroke-width="1.3" stroke-dasharray="6 5"/>
+<text x="39" y="469" text-anchor="start" font-size="11" font-weight="650" fill="#aeb7a4">04 / VALIDATION &amp; REVIEW</text>
+<text x="39" y="496" text-anchor="start" font-size="16" font-weight="650" fill="#edf0e7">算术、口径与证据分别核验</text>
+<text x="39" y="521" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">证据不足时标识推测；保留替代值和证伪条件。</text>
+<rect x="545" y="484" width="95" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="592.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">公式复算</text>
+<rect x="650" y="484" width="95" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="697.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">口径一致</text>
+<rect x="755" y="484" width="95" height="31" rx="15.5" fill="#232720" stroke="#68745f"/>
+<text x="802.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">独立证据</text>
+<rect x="860" y="484" width="95" height="31" rx="15.5" fill="#35432e" stroke="#afc39c"/>
+<text x="907.5" y="504" text-anchor="middle" font-size="13" font-weight="400" fill="#edf0e7">敏感性</text>
+<path d="M640 499.5H650" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M745 499.5H755" fill="none" stroke="#68745f" stroke-width="1.2" />
+<path d="M850 499.5H860" fill="none" stroke="#68745f" stroke-width="1.2" />
+<text x="545" y="535" text-anchor="start" font-size="12" font-weight="400" fill="#aeb7a4">验收范围与证据限制写入工作簿。</text>
+</svg>

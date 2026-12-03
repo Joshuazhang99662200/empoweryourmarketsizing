@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+  <title id="title">市场规模研究流程</title>
+  <desc id="desc">从研究输入、市场口径、经济关系、证据台账，到参数判断、逐年公式计算、情景敏感性和三类核验，最终交付可复算 Excel。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#8C927F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrowSmall" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L8,5 L1,9" fill="none" stroke="#A6AA99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      .sans{font-family:'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif}
+      .serif{font-family:'Noto Serif CJK SC',serif}
+      .eyebrow{font-size:15px;font-weight:700;letter-spacing:4px;fill:#77806C}
+      .main-title{font-size:35px;font-weight:600;fill:#30372F}
+      .subtitle{font-size:17px;fill:#77796F}
+      .card{fill:#FFFEFB;stroke:#DDD8CB;stroke-width:1.5}
+      .step{fill:#EEF0E8}
+      .step-text{font-size:14px;font-weight:700;letter-spacing:1.2px;fill:#64715C}
+      .card-title{font-size:22px;font-weight:700;fill:#343B32}
+      .card-line{font-size:16px;fill:#686C62}
+      .connector{fill:none;stroke:#9AA08F;stroke-width:2.2;marker-end:url(#arrow)}
+      .connector-soft{fill:none;stroke:#B4B7A9;stroke-width:1.8;marker-end:url(#arrowSmall)}
+      .branch-title{font-size:16px;font-weight:700;fill:#596650}
+      .branch-copy{font-size:16px;fill:#666B60}
+      .deliver-title{font-size:23px;font-weight:700;fill:#343B32}
+      .chip{fill:#F1F0E9;stroke:#E1DED3;stroke-width:1}
+      .chip-text{font-size:15px;fill:#62685B}
+      .foot{font-size:13px;fill:#929286;letter-spacing:.5px}
+    </style>
+  </defs>
+  <rect width="1600" height="1080" fill="#F8F6F0"/>
+  <path d="M60 135 H1540" stroke="#E4E0D5" stroke-width="1.5"/>
+  <text x="60" y="55" class="sans eyebrow">MARKET SIZING / RESEARCH WORKFLOW</text>
+  <text x="60" y="100" class="serif main-title">从研究命题到可复算的市场规模</text>
+  <text x="60" y="125" class="sans subtitle">以真实交易关系组织模型，用证据约束参数，用公式完成复算</text>
+  <g transform="translate(60 175)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">01</text><text x="22" y="82" class="sans card-title">输入材料</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">研究命题 / BP / 历史模型</text><text x="22" y="160" class="sans card-line">目标问题、原始主张与已有公式</text><text x="22" y="188" class="sans card-line">报告、业务数据、历史测算底稿</text></g>
+  <g transform="translate(450 175)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">02</text><text x="22" y="82" class="sans card-title">明确市场口径</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">地域、期间、产品与服务</text><text x="22" y="160" class="sans card-line">客户、场景、购买者 / 付款者 / 使用者</text><text x="22" y="188" class="sans card-line">指标单位、纳入项与排除项</text></g>
+  <g transform="translate(840 175)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">03</text><text x="22" y="82" class="sans card-title">组合经济关系</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">从 21 种经济关系原子中选取</text><text x="22" y="160" class="sans card-line">按交易过程连接公式树与变量</text><text x="22" y="188" class="sans card-line">检查分母、层级与重复计算</text></g>
+  <g transform="translate(1230 175)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">04</text><text x="22" y="82" class="sans card-title">建立证据台账</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">原始值、单位、地域、期间</text><text x="22" y="160" class="sans card-line">来源定位与证据状态</text><text x="22" y="188" class="sans card-line">披露 / 主张 / 估计 / 推导 / 未知</text></g>
+  <path d="M380 280 H438" class="connector"/><path d="M770 280 H828" class="connector"/><path d="M1160 280 H1218" class="connector"/>
+  <path d="M1390 385 V424" class="connector-soft"/>
+  <rect x="60" y="435" width="1480" height="92" rx="13" fill="#F0EFE7" stroke="#DEDCCF" stroke-width="1.3"/>
+  <rect x="82" y="454" width="210" height="30" rx="15" fill="#E2E6DA"/><text x="187" y="474" text-anchor="middle" class="sans branch-title">资料不足时的推测路径</text>
+  <text x="320" y="474" class="sans branch-copy">可观察锚点</text><path d="M430 468 H465" class="connector-soft"/>
+  <text x="485" y="474" class="sans branch-copy">代理差异</text><path d="M585 468 H620" class="connector-soft"/>
+  <text x="640" y="474" class="sans branch-copy">业务机制与约束</text><path d="M785 468 H820" class="connector-soft"/>
+  <text x="840" y="474" class="sans branch-copy">研究采用值</text>
+  <text x="320" y="502" class="sans" font-size="14" fill="#88897D">保留替代值与证伪条件；推测值与原始未知分开记录，不写成已披露数据</text>
+  <path d="M1390 527 V579" class="connector"/>
+  <g transform="translate(1230 600)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">05</text><text x="22" y="82" class="sans card-title">形成参数判断</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">历史基线与变化驱动</text><text x="22" y="160" class="sans card-line">代理差异调整、逐年参数路径</text><text x="22" y="188" class="sans card-line">采用值、替代值与失效条件</text></g>
+  <g transform="translate(840 600)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">06</text><text x="22" y="82" class="sans card-title">逐年公式计算</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">原始观察 → 采用参数 → 计算明细</text><text x="22" y="160" class="sans card-line">年度结果与分支计算</text><text x="22" y="188" class="sans card-line">输入可编辑、公式可追溯</text></g>
+  <g transform="translate(450 600)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">07</text><text x="22" y="82" class="sans card-title">情景与敏感性</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">基准 / 上行 / 下行情景</text><text x="22" y="160" class="sans card-line">关键参数敏感性分析</text><text x="22" y="188" class="sans card-line">解释结果变化与影响来源</text></g>
+  <g transform="translate(60 600)"><rect width="320" height="210" rx="14" class="card"/><rect x="22" y="20" width="62" height="28" rx="14" class="step"/><text x="53" y="39" text-anchor="middle" class="sans step-text">08</text><text x="22" y="82" class="sans card-title">三类核验</text><path d="M22 101 H298" stroke="#E8E4D9"/><text x="22" y="132" class="sans card-line">算术：公式复算与输入联动</text><text x="22" y="160" class="sans card-line">口径：单位、期间、交易层级</text><text x="22" y="188" class="sans card-line">证据：独立来源与引用核对</text></g>
+  <path d="M1230 705 H1172" class="connector"/><path d="M840 705 H782" class="connector"/><path d="M450 705 H392" class="connector"/><path d="M220 810 V870" class="connector"/>
+  <rect x="60" y="885" width="1480" height="140" rx="16" fill="#E9EDE4" stroke="#D4DCCD" stroke-width="1.5"/>
+  <text x="90" y="932" class="sans deliver-title">最终交付：一份可复算的 Excel</text>
+  <text x="90" y="965" class="sans subtitle">研究过程、公式与结果统一留在工作簿中；输入可编辑，计算可复核</text>
+  <g transform="translate(780 910)"><rect width="132" height="42" rx="21" class="chip"/><text x="66" y="27" text-anchor="middle" class="sans chip-text">结论与口径</text><rect x="145" width="132" height="42" rx="21" class="chip"/><text x="211" y="27" text-anchor="middle" class="sans chip-text">模型与公式</text><rect x="290" width="132" height="42" rx="21" class="chip"/><text x="356" y="27" text-anchor="middle" class="sans chip-text">证据与参数</text><rect x="435" width="132" height="42" rx="21" class="chip"/><text x="501" y="27" text-anchor="middle" class="sans chip-text">计算明细</text><rect x="580" width="150" height="42" rx="21" class="chip"/><text x="655" y="27" text-anchor="middle" class="sans chip-text">敏感性与勾稽</text></g>
+  <text x="1540" y="1060" text-anchor="end" class="sans foot">EMPOWER YOUR MARKET SIZING</text>
+</svg>

@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/brand/brand-lockup.png" alt="Empower Your Market Sizing" width="760" />
+  <img src="https://raw.githubusercontent.com/Joshuazhang99662200/empoweryourmarketsizing/main/assets/brand/brand-lockup.png" alt="Empower Your Market Sizing" width="760" />
 </h1>
 
 <p align="center">市场规模测算与 BP 复核</p>
@@ -30,19 +30,11 @@
 
 一项研究从输入材料开始，经过口径定义、模型搭建、变量查证和逐年计算，最后形成工作簿。各环节使用同一套变量和计算关系，修改输入后可以沿模型依赖关系重算。
 
-```mermaid
-flowchart TD
-    A[研究命题 / BP / 已有模型] --> B[明确市场口径]
-    B --> C[选择经济关系]
-    C --> D[查证变量与来源]
-    D --> E[确定参数与年度路径]
-    E --> F[建立公式并执行计算]
-    F --> G[情景与敏感性分析]
-    G --> H[算术、口径和证据核验]
-    H --> I[交付可复算 Excel]
-    D -. 证据不足 .-> J[锚点、代理差异与合理推测]
-    J --> E
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Joshuazhang99662200/empoweryourmarketsizing/main/assets/diagrams/research-workflow.svg" alt="市场规模研究流程图：从研究输入到可复算 Excel 的八个阶段" width="1100" />
+</p>
+
+<sub>流程按研究输入、市场定义、模型构建、证据整理、参数判断、逐年计算、情景分析与三类核验展开。资料不足时，单独保留推测依据、替代值和证伪条件。</sub>
 
 ## 每一步怎么做
 

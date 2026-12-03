@@ -1,0 +1,4 @@
+interface:
+  display_name: 市场规模测算与重算
+  short_description: 从命题或BP研究、推测和重算市场规模，只交付一份含完整逻辑与勾稽的公式Excel
+  default_prompt: 使用 $market-sizing 研究命题或BP，保留合理推测、参数论证、动态结构与联动核验，最后读取内置Anthropic XLSX技能组织和封装，只交付一份包含逻辑、依据、公式、逐年结果、情景和勾稽的Excel。

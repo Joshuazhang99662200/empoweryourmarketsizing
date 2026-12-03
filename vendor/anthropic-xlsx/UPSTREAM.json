@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/anthropics/skills",
+  "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "source_directory": "skills/xlsx",
+  "license": "Apache-2.0",
+  "selection": "Unmodified official Skill plus its recalculation script and required office helper. Unrelated shared Office utilities omitted.",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "source_url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/SKILL.md",
+      "git_blob_sha": "419ecd344b776826107eef93a9727af3772cb755",
+      "sha256": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6"
+    },
+    {
+      "path": "LICENSE.txt",
+      "source_url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/LICENSE.txt",
+      "git_blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "scripts/recalc.py",
+      "source_url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/scripts/recalc.py",
+      "git_blob_sha": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd",
+      "sha256": "7265aa4a41f5273596ee5694ce8a4d881c18adafb6203fece769107d08403263"
+    },
+    {
+      "path": "scripts/office/soffice.py",
+      "source_url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/scripts/office/soffice.py",
+      "git_blob_sha": "59b18d91ba8dfc523fbc436d8aebceb2ddb2af9d",
+      "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+name: market-sizing
+slug: empoweryourmarketsizing
+display_name: Empower Your Market Sizing｜市场规模测算
+displayName: Empower Your Market Sizing｜市场规模测算
+display_name_en: Empower Your Market Sizing
+version: 6.0.0
+author: Joshuazhang99662200
+license: MIT
+summary: 按命题或BP建立市场规模模型，合理推测并验证；最后用Anthropic XLSX技能封装，只交付一份完整公式Excel。
+description: 根据自然语言研究命题、BP或已有测算，构建并执行可审计的市场规模测算与重算。按实际交易组合量价、渗透、单耗、覆盖份额、产能和存量更新等经济关系，查证变量、执行计算，交付一份包含公式树、证据底稿、差异解释和敏感性的Excel。用于估算市场空间或核查BP市场数字；不用于仅摘录第三方规模、企业估值或完整尽调。
+source: https://github.com/Joshuazhang99662200/empoweryourmarketsizing
+tags:
+- market-sizing
+- market-research
+- business-plan
+- financial-modeling
+- excel
+- agent-skills
